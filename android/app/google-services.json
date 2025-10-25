@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1058542647065",
+    "project_id": "nutrivio-59395",
+    "storage_bucket": "nutrivio-59395.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1058542647065:android:74646956c1a774af64b788",
+        "android_client_info": {
+          "package_name": "com.nutrivio_clean"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1058542647065-1594337n3lrk9sv6voa0ml9do155s58u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nutrivio_clean",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "1058542647065-g9anvos1853ol7u8cuknu45ad179cuu9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgmmdoaA8QX3Rtb8dATdkwgVATrm7FljE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1058542647065-g9anvos1853ol7u8cuknu45ad179cuu9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

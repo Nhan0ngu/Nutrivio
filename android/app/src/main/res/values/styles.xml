@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+    <item name="android:forceDarkAllowed">false</item>
+    <item name="android:statusBarColor">@color/nutrivio_bg</item>
+    <item name="android:windowLightStatusBar">true</item>
+    <item name="android:navigationBarColor">@color/nutrivio_bg</item>
+  </style>
+</resources>
